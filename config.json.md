@@ -4,7 +4,7 @@
     "server_ipv6": "[::]",
     "local_address":"127.0.0.1",
     "local_port":1080,
-    "server_port" : 5001,
+    "server_port" : 8388,
     "password" : "I9qtE7rRDA0czMwb",
     "timeout":300,
     "method":"aes-256-cfb",
