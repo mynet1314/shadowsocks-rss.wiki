@@ -5,7 +5,7 @@
     "local_address":"127.0.0.1",
     "local_port":1080,
     "server_port" : 8388,
-    "password" : "I9qtE7rRDA0czMwb",
+    "password" : "yourpasswd",
     "timeout":300,
     "method":"aes-256-cfb",
     "protocol": "auth_aes128_md5",
